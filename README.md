@@ -5,7 +5,7 @@
   </picture></a>
 </p>
 
-<a href="https://soyboi.tech"><img src="hero.svg" width="100%" alt="watch back. watch tv. watch him golf. see every place. next to the words, soyboi, a block of tofu, lifts his sunglasses in the middle of a radar and stares at them with wide eyes."></a>
+<a href="https://soyboi.tech"><img src="hero.svg" width="100%" alt="watch back. watch tv. watch him golf. see every place. next to the words, soyboi, a block of tofu in sunglasses, sits in the middle of a radar and drinks soy milk through a straw."></a>
 
 hi, i'm spencer, aka soyboi. i make apps, websites and a little hardware for keeping an eye on things.
 
