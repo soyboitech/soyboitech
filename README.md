@@ -1,3 +1,10 @@
+<p align="center">
+  <a href="https://soyboi.tech"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="logo-dark.svg">
+    <img src="logo-light.svg" width="460" alt="soyboi.tech">
+  </picture></a>
+</p>
+
 <a href="https://soyboi.tech"><img src="hero.svg" width="100%" alt="watch back. watch tv. watch him golf. see every place. next to the words, soyboi, a block of tofu in sunglasses, waves from the middle of a radar."></a>
 
 hi, i'm spencer, aka soyboi. i make apps, websites and a little hardware for keeping an eye on things.
