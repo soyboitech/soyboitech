@@ -25,9 +25,9 @@ hi, i'm spencer, aka soyboi. i make apps, websites and a little hardware for kee
 
 [rerunguide.tv](https://rerunguide.tv) · [apple tv, iphone, ipad + mac](https://apps.apple.com/us/app/rerunguide/id6827294513) · [google tv + android](https://play.google.com/store/apps/details?id=com.rerunguide.app) · [fire tv](https://www.amazon.com/dp/B0HPZ3F7TT/)
 
-<a href="https://istrumpgolfing.today"><img align="right" width="112" src="golf.webp" alt="is trump golfing today?"></a>
+<a href="https://github.com/soyboitech/istrumpgolfing.today"><img align="right" width="112" src="golf.webp" alt="is trump golfing today?"></a>
 
-### [is trump golfing today?](https://istrumpgolfing.today)
+### [is trump golfing today?](https://github.com/soyboitech/istrumpgolfing.today)
 
 **watch him golf.** a yes or no for today, a running count of golf days this term, and an estimate of what the trips cost taxpayers. built from his public schedule and press reports.
 
